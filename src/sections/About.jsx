@@ -49,22 +49,21 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a passionate software engineer with over 5 years of
-                experience crafting digital products that make a difference. My
-                journey started with a curiosity for how things work on the web,
-                and it has evolved into a deep expertise in modern frontend
-                technologies.
+                I'm a dedicated aspiring software engineer with a strong academic
+                foundation and a relentless appetite for learning. My coding journey
+                began with a deep curiosity for solving problems on the web, and it has
+                grown into a commitment to building high-quality frontend experiences.
               </p>
               <p>
-                I specialize in React, Next.js, and TypeScript, building
-                everything from sleek landing pages to complex enterprise
-                applications. My approach combines technical excellence with a
-                keen eye for design and user experience.
+                I specialize in modern technologies like Next.js and TypeScript, 
+                having built several personal and academic projects to hone my skills. 
+                I'm eager to bring my fresh perspective and technical dedication to a 
+                professional development team.
               </p>
               <p>
-                When I'm not coding, you'll find me exploring new technologies,
-                contributing to open-source projects, or sharing knowledge with
-                the developer community.
+                When I'm not coding, you'll find me participating in hackathons, 
+                contributing to open-source project documentation, and learning the
+                latest patterns in web architecture.
               </p>
             </div>
 

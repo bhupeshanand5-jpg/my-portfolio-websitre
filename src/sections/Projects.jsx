@@ -1,45 +1,60 @@
 import { ArrowUpRight, Github } from "lucide-react";
 import { AnimatedBorderButton } from "@/components/AnimatedBorderButton";
+import { useState } from "react";
+
 const projects = [
   {
-    title: "Fintech Dashboard",
+    title: "GreenGrocery E-commerce",
     description:
-      "A comprehensive financial analytics platform with real-time data visualization, portfolio management, and AI-powered insights.",
+      "A comprehensive grocery delivery platform featuring Firebase authentication, a responsive product storefront, and a persistent local storage cart system.",
+    image: "/projects/Screenshot 2026-04-07 170125.png",
+    tags: ["HTML5", "CSS3", "Vanilla JS", "Firebase"],
+    link: "https://resplendent-sprinkles-5590e7.netlify.app/",
+    github: "#",
+  },
+  {
+    title: "Nova UI: Premium CSS Design System",
+    description:
+      "A curated collection of high-end UI components built with Vanilla CSS and Modern JS. Features a 'True Black' aesthetic, micro-animations, and zero dependencies, optimized for developer tools and sleek dashboards.",
+    image: "/projects/Screenshot 2026-04-09 181744.png",
+    tags: ["Frontend", "Vanilla CSS", "Vite", "Lucide"],
+    link: "https://clever-cocada-271414.netlify.app/",
+    github: "https://github.com/ShivamChaturvedi54/css-ui-library.git",
+  },
+  {
+    title: "EcoTrack: Personal Finance App",
+    description:
+      "A modern finance tracker designed to help students manage expenses. Features include data visualization with Recharts and custom categorizations.",
     image: "/projects/project1.png",
-    tags: ["React", "Typescript", "NodeJS"],
+    tags: ["Frontend", "Typescript", "Recharts"],
     link: "#",
     github: "#",
   },
   {
-    title: "E-Commerce Platform",
+    title: "ChatGen: AI Integration Project",
     description:
-      "A full-featured e-commerce solution with inventory management, payment processing, and analytics dashboard.",
-    image: "/projects/project2.png",
-    tags: ["Next.js", "Stripe", "PostgreSQL", "Tailwind"],
-    link: "#",
-    github: "#",
-  },
-  {
-    title: "AI Writing Assistant",
-    description:
-      "An intelligent writing tool powered by GPT-4, helping users create better content faster.",
+      "An experimental project exploring the OpenAI API to create a smart study companion with persistent chat history and Markdown support.",
     image: "/projects/project3.png",
-    tags: ["React", "OpenAI", "Python", "FastAPI"],
+    tags: ["Modern JS", "OpenAI API", "Node.js"],
     link: "#",
     github: "#",
   },
   {
-    title: "Project Management Tool",
+    title: "DevCollab: Team Task Planner",
     description:
-      "A collaborative workspace for teams with real-time updates, task tracking, and integrations.",
+      "A collaborative project management tool built to facilitate teamwork during hackathons. Features real-time state sync and responsive Kanban boards.",
     image: "/projects/project4.png",
-    tags: ["Next.js", "Socket.io", "MongoDB", "Redis"],
+    tags: ["Modern JS", "Prisma", "Socket.io"],
     link: "#",
     github: "#",
   },
 ];
 
 export const Projects = () => {
+  const [showAll, setShowAll] = useState(false);
+
+  const displayedProjects = showAll ? projects : projects.slice(0, 4);
+
   return (
     <section id="projects" className="py-32 relative overflow-hidden">
       {/* Bg glows */}
@@ -59,14 +74,14 @@ export const Projects = () => {
             </span>
           </h2>
           <p className="text-muted-foreground animate-fade-in animation-delay-200">
-            A selection of my recent work, from complex web applications to
-            innovative tools that solve real-world problems.
+            A showcase of my journeys through code—from initial concepts in the
+            classroom to fully functional applications built for the real world.
           </p>
         </div>
 
         {/* Projects Grid */}
         <div className="grid md:grid-cols-2 gap-8">
-          {projects.map((project, idx) => (
+          {displayedProjects.map((project, idx) => (
             <div
               key={idx}
               className="group glass rounded-2xl overflow-hidden animate-fade-in md:row-span-1"
@@ -133,12 +148,14 @@ export const Projects = () => {
         </div>
 
         {/* View All CTA */}
-        <div className="text-center mt-12 animate-fade-in animation-delay-500">
-          <AnimatedBorderButton>
-            View All Projects
-            <ArrowUpRight className="w-5 h-5" />
-          </AnimatedBorderButton>
-        </div>
+        {!showAll && (
+          <div className="text-center mt-12 animate-fade-in animation-delay-500">
+            <AnimatedBorderButton onClick={() => setShowAll(true)}>
+              View All Projects
+              <ArrowUpRight className="w-5 h-5" />
+            </AnimatedBorderButton>
+          </div>
+        )}
       </div>
     </section>
   );

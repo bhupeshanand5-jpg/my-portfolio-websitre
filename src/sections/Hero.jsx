@@ -4,14 +4,13 @@ import {
   ChevronDown,
   Github,
   Linkedin,
-  Twitter,
   Download,
 } from "lucide-react";
+import { XIcon } from "../components/icons/XIcon";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const skills = [
-  "React",
-  "Next.js",
+  "Modern JS",
   "TypeScript",
   "Node.js",
   "GraphQL",
@@ -33,28 +32,35 @@ const skills = [
 export const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
-      {/* Bg */}
-      <div className="absolute inset-0">
-        <img
-          src="/hero-bg.jpg"
-          alt="Hero image"
-          className="w-full h-full object-cover opacity-40"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-background/20 via-background/80 to-background" />
+      {/* Bg Layer 1: Base & Mesh */}
+      <div className="absolute inset-0 bg-[#0f1418]">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,#20b2a615_0%,transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_0%_100%,#20b2a610_0%,transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_100%_100%,#20b2a605_0%,transparent_50%)]" />
       </div>
+
+      {/* Bg Layer 2: Grid & Noise */}
+      <div 
+        className="absolute inset-0 opacity-[0.15] mix-blend-overlay"
+        style={{ 
+          backgroundImage: `url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.1' fill-rule='evenodd'%3E%3Cpath d='M0 40L40 0H20L0 20M40 40V20L20 40'/%3E%3C/g%3E%3C/svg%3E")`,
+        }}
+      />
+      
+      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/50 to-background" />
 
       {/* Green Dots */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         {[...Array(30)].map((_, i) => (
           <div
+            key={i}
             className="absolute w-1.5 h-1.5 rounded-full opacity-60"
             style={{
               backgroundColor: "#20B2A6",
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
-              animation: `slow-drift ${
-                15 + Math.random() * 20
-              }s ease-in-out infinite`,
+              animation: `slow-drift ${15 + Math.random() * 20
+                }s ease-in-out infinite`,
               animationDelay: `${Math.random() * 5}s`,
             }}
           />
@@ -69,34 +75,36 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Software Engineer • React Specialist
+                Aspiring Software Engineer | Frontend Developer
               </span>
             </div>
 
             {/* Headline */}
-            <div className="space-y-4">
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold leading-tight animate-fade-in animation-delay-100">
-                Crafting <span className="text-primary glow-text">digital</span>
+            <div className="space-y-6">
+              <h1 className="text-6xl md:text-7xl lg:text-8xl font-black tracking-tight leading-[1.1] animate-fade-in animation-delay-100">
+                Building <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-primary/60 glow-text">extraordinary</span>
                 <br />
-                experiences with
+                digital futures with
                 <br />
-                <span className="font-serif italic font-normal text-white">
-                  precision.
+                <span className="font-serif italic font-normal text-white/90">
+                  artistic code.
                 </span>
               </h1>
-              <p className="text-lg text-muted-foreground max-w-lg animate-fade-in animation-delay-200">
-                Hi, I'm Pedro Machado — a software engineer specializing in
-                React, Next.js, and TypeScript. I build scalable, performant web
-                applications that users love.
+              <p className="text-xl text-muted-foreground/80 max-w-xl leading-relaxed animate-fade-in animation-delay-200">
+                Hi, I'm Shivam — a Next-Gen developer architecting seamless digital experiences. 
+                I'm actively seeking my first professional role and would love to connect 
+                with recruiters, mentors, or fellow developers!
               </p>
             </div>
 
             {/* CTAs */}
             <div className="flex flex-wrap gap-4 animate-fade-in animation-delay-300">
-              <Button size="lg">
-                Contact Me <ArrowRight className="w-5 h-5" />
-              </Button>
-              <AnimatedBorderButton>
+              <a href="#contact">
+                <Button size="lg">
+                  Contact Me <ArrowRight className="w-5 h-5" />
+                </Button>
+              </a>
+              <AnimatedBorderButton onClick={() => window.open('/projects/Shivam_Resume.pdf', '_blank')}>
                 <Download className="w-5 h-5" />
                 Download CV
               </AnimatedBorderButton>
@@ -106,13 +114,15 @@ export const Hero = () => {
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
               <span className="text-sm text-muted-foreground">Follow me: </span>
               {[
-                { icon: Github, href: "#" },
-                { icon: Linkedin, href: "#" },
-                { icon: Twitter, href: "#" },
+                { icon: Github, href: "https://github.com/ShivamChaturvedi54" },
+                { icon: Linkedin, href: "https://linkedin.com/in/hackwithshivam" },
+                { icon: XIcon, href: "https://x.com/SpeedGu05020583" },
               ].map((social, idx) => (
                 <a
                   key={idx}
                   href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-2 rounded-full glass hover:bg-primary/10 hover:text-primary transition-all duration-300"
                 >
                   {<social.icon className="w-5 h-5" />}
@@ -120,38 +130,30 @@ export const Hero = () => {
               ))}
             </div>
           </div>
+
           {/* Right Column - Profile Image */}
-          <div className="relatice animate-fade-in animation-delay-300">
-            {/* Profile Image */}
-            <div className="relative max-w-md mx-auto">
-              <div
-                className="absolute inset-0 
-              rounded-3xl bg-gradient-to-br 
-              from-primary/30 via-transparent 
-              to-primary/10 blur-2xl animate-pulse"
-              />
-              <div className="relative glass rounded-3xl p-2 glow-border">
+          <div className="relative animate-fade-in animation-delay-300">
+            {/* Background elements for Profile Image */}
+            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-primary/10 blur-[120px] rounded-full opacity-50" />
+            
+            <div className="relative max-w-sm mx-auto">
+              {/* Animated rings around profile */}
+              <div className="absolute inset-0 border border-primary/20 rounded-[2.5rem] -rotate-6 scale-105 animate-pulse" />
+              <div className="absolute inset-0 border border-primary/10 rounded-[2.5rem] rotate-3 scale-110" />
+              
+              <div className="relative glass rounded-[2.5rem] p-3 glow-border overflow-hidden group">
+                {/* Shine effect on hover */}
+                <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out" />
+                
                 <img
                   src="/profile-photo.jpg"
-                  alt="Pedro Machado"
-                  className="w-full aspect-[4/5] object-cover rounded-2xl"
+                  alt="Portfolio Profile"
+                  className="w-full aspect-[4/5] object-cover rounded-[1.8rem] grayscale-[20%] hover:grayscale-0 transition-all duration-700"
                 />
 
-                {/* Floating Badge */}
-                <div className="absolute -bottom-4 -right-4 glass rounded-xl px-4 py-3 animate-float">
-                  <div className="flex items-center gap-3">
-                    <div className="w-3 h-3 bg-green-500 rounded-full animate-pulse" />
-                    <span className="text-sm font-medium">
-                      Available for work
-                    </span>
-                  </div>
-                </div>
-                {/* Stats Badge */}
-                <div className="absolute -top-4 -left-4 glass rounded-xl px-4 py-3 animate-float animation-delay-500">
-                  <div className="text-2xl font-bold text-primary">5+</div>
-                  <div className="text-xs text-muted-foreground">
-                    Years Exp.
-                  </div>
+                {/* Accent Decor */}
+                <div className="absolute -top-4 -left-4 w-12 h-12 glass rounded-xl flex items-center justify-center -rotate-12 border-primary/20">
+                  <div className="w-2 h-2 bg-primary rounded-full" />
                 </div>
               </div>
             </div>

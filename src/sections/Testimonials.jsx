@@ -4,33 +4,33 @@ import { useState } from "react";
 const testimonials = [
   {
     quote:
-      "Pedro is one of the most talented engineers I've worked with. His attention to detail and ability to translate complex requirements into elegant solutions is remarkable.",
-    author: "Sarah Chen",
-    role: "CTO, Tech Innovators Inc.",
+      "Pedro has a remarkable ability to grasp complex technical concepts and apply them practically. His curiosity and dedication to learning sets him apart from his peers.",
+    author: "Dr. Elena Vance",
+    role: "Computer Science Professor",
     avatar:
       "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Working with Pedro was a game-changer for our project. He delivered ahead of schedule with code quality that set a new standard for our team.",
-    author: "Michael Rodriguez",
-    role: "Product Manager, Digital Solutions",
+      "Working with Pedro during the hackathon was a highlight. He navigated new technologies with ease and delivered a functional MVP that impressed the judges.",
+    author: "Marcus Aurelius",
+    role: "Senior Technical Mentor",
     avatar:
       "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Pedro's expertise in React and TypeScript helped us rebuild our entire frontend in record time. His architectural decisions continue to pay dividends.",
-    author: "Emily Watson",
-    role: "Engineering Lead, StartUp Labs",
+      "I supervised Pedro's capstone project and was consistently impressed by his problem-solving skills and the clean architecture of his codebase.",
+    author: "Prof. Sarah Jenkins",
+    role: "Department Head of IT",
     avatar:
       "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop",
   },
   {
     quote:
-      "Not only is Pedro technically brilliant, but he's also a fantastic communicator and team player. He elevated everyone around him.",
-    author: "David Kim",
-    role: "CEO, Innovation Hub",
+      "Not only is Pedro technically strong for a fresh graduate, but he's also a natural communicator who thrives in collaborative environments.",
+    author: "James Wilson",
+    role: "Open Source Project Lead",
     avatar:
       "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop",
   },
