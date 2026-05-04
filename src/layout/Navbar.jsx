@@ -9,7 +9,7 @@ const navLinks = [
   { href: "#contact", label: "Contact Me" },
 ];
 
-export const Navbar = () => {
+export const Navbar = ({ onResumeClick }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -34,7 +34,7 @@ export const Navbar = () => {
           href="#"
           className="text-xl font-bold tracking-tight hover:text-primary"
         >
-          S<span className="text-primary">.</span>
+          B<span className="text-primary">.</span>
         </a>
 
         {/* Desktop Nav */}
@@ -54,7 +54,7 @@ export const Navbar = () => {
 
         {/* CTA Button */}
         <div className="hidden md:block">
-          <Button size="sm" onClick={() => window.open('/projects/Shivam_Resume.pdf', '_blank')}>Resume</Button>
+          <Button size="sm" onClick={onResumeClick}>Resume</Button>
         </div>
 
         {/* Mobile Menu Button */}
@@ -81,7 +81,7 @@ export const Navbar = () => {
               </a>
             ))}
 
-            <Button onClick={() => { setIsMobileMenuOpen(false); window.open('/projects/Shivam_Resume.pdf', '_blank'); }}>
+            <Button onClick={() => { setIsMobileMenuOpen(false); onResumeClick(); }}>
               Resume
             </Button>
           </div>

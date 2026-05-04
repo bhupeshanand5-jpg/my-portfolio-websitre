@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
 @theme {
-  --color-background: #0f1418;
-  --color-foreground: #f0f2f5;
+  --color-background: #0a0514;
+  --color-foreground: #f5f3ff;
 
-  --color-card: #141a1f;
+  --color-card: #130c24;
 
-  --color-primary: #20b2a6;
+  --color-primary: #8b5cf6;
   --color-primary-foreground: #ffffff;
 
-  --color-secondary: #1f2830;
-  --color-secondary-foreground: #20b2a6;
+  --color-secondary: #1a1233;
+  --color-secondary-foreground: #a78bfa;
 
-  --color-muted: #252e37;
-  --color-muted-foreground: #7a8491;
+  --color-muted: #1e1b4b;
+  --color-muted-foreground: #94a3b8;
 
-  --color-border: #242b32;
+  --color-border: #2e2a4d;
 
   --radius: 0.75rem;
 
-  --color-highlight: #f5a623;
-  --color-surface: #1a2329;
+  --color-highlight: #d946ef;
+  --color-surface: #160f29;
 }
 
 @layer base {
@@ -171,9 +171,9 @@
   }
 
   .animated-border:hover {
-    background-color: color-mix(in srgb, #26c4b8 15%, transparent);
+    background-color: color-mix(in srgb, #8b5cf6 15%, transparent);
     backdrop-filter: blur(16px);
-    box-shadow: 0 0 20px color-mix(in srgb, #26c4b8 20%, transparent);
+    box-shadow: 0 0 20px color-mix(in srgb, #8b5cf6 20%, transparent);
   }
 
   .timeline-glow {

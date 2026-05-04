@@ -4,49 +4,22 @@ import { useState } from "react";
 
 const projects = [
   {
-    title: "GreenGrocery E-commerce",
+    title: "GreenGrocery: Full-Stack E-Commerce Platform",
     description:
-      "A comprehensive grocery delivery platform featuring Firebase authentication, a responsive product storefront, and a persistent local storage cart system.",
+      "Built a fully functional grocery e-commerce web app with product listings, category filters, shopping cart, and checkout flow. Implemented dynamic cart state management using vanilla JavaScript.",
     image: "/projects/Screenshot 2026-04-07 170125.png",
-    tags: ["HTML5", "CSS3", "Vanilla JS", "Firebase"],
+    tags: ["HTML", "CSS", "JavaScript", "Full-Stack"],
     link: "https://resplendent-sprinkles-5590e7.netlify.app/",
     github: "#",
   },
   {
     title: "Nova UI: Premium CSS Design System",
     description:
-      "A curated collection of high-end UI components built with Vanilla CSS and Modern JS. Features a 'True Black' aesthetic, micro-animations, and zero dependencies, optimized for developer tools and sleek dashboards.",
+      "Designed and developed a comprehensive CSS component library featuring buttons, cards, modals, and navbars. Implemented a consistent design token system with custom CSS variables.",
     image: "/projects/Screenshot 2026-04-09 181744.png",
-    tags: ["Frontend", "Vanilla CSS", "Vite", "Lucide"],
+    tags: ["HTML", "CSS", "JavaScript", "UI UX"],
     link: "https://clever-cocada-271414.netlify.app/",
-    github: "https://github.com/ShivamChaturvedi54/css-ui-library.git",
-  },
-  {
-    title: "EcoTrack: Personal Finance App",
-    description:
-      "A modern finance tracker designed to help students manage expenses. Features include data visualization with Recharts and custom categorizations.",
-    image: "/projects/project1.png",
-    tags: ["Frontend", "Typescript", "Recharts"],
-    link: "#",
-    github: "#",
-  },
-  {
-    title: "ChatGen: AI Integration Project",
-    description:
-      "An experimental project exploring the OpenAI API to create a smart study companion with persistent chat history and Markdown support.",
-    image: "/projects/project3.png",
-    tags: ["Modern JS", "OpenAI API", "Node.js"],
-    link: "#",
-    github: "#",
-  },
-  {
-    title: "DevCollab: Team Task Planner",
-    description:
-      "A collaborative project management tool built to facilitate teamwork during hackathons. Features real-time state sync and responsive Kanban boards.",
-    image: "/projects/project4.png",
-    tags: ["Modern JS", "Prisma", "Socket.io"],
-    link: "#",
-    github: "#",
+    github: "https://github.com/bhupeshanand5-jpg/css-ui-library.git",
   },
 ];
 

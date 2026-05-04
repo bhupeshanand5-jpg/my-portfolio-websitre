@@ -49,21 +49,21 @@ export const About = () => {
 
             <div className="space-y-4 text-muted-foreground animate-fade-in animation-delay-200">
               <p>
-                I'm a dedicated aspiring software engineer with a strong academic
-                foundation and a relentless appetite for learning. My coding journey
-                began with a deep curiosity for solving problems on the web, and it has
-                grown into a commitment to building high-quality frontend experiences.
+                I'm a driven Full Stack Developer, passionate and detail-oriented, with strong
+                knowledge of programming languages like Java, JavaScript, and modern web technologies. 
+                My coding journey is focused on designing, developing, and maintaining efficient 
+                and scalable applications.
               </p>
               <p>
-                I specialize in modern technologies like Next.js and TypeScript, 
-                having built several personal and academic projects to hone my skills. 
-                I'm eager to bring my fresh perspective and technical dedication to a 
+                I specialize in full-stack development, having built comprehensive projects 
+                using React, Node.js, and Java (SpringBoot/Hibernate). I have a solid 
+                understanding of data structures, algorithms, and problem-solving techniques, 
+                which I apply to every line of code I write.
+              </p>
+              <p>
+                I'm currently pursuing my B.Tech in Computer Science & Engineering and I'm 
+                eager to bring my fresh perspective and technical dedication to a 
                 professional development team.
-              </p>
-              <p>
-                When I'm not coding, you'll find me participating in hackathons, 
-                contributing to open-source project documentation, and learning the
-                latest patterns in web architecture.
               </p>
             </div>
 

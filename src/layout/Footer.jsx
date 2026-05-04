@@ -2,9 +2,9 @@ import { Github, Linkedin, Heart } from "lucide-react";
 import { XIcon } from "../components/icons/XIcon";
 
 const socialLinks = [
-  { icon: Github, href: "https://github.com/ShivamChaturvedi54", label: "GitHub" },
-  { icon: Linkedin, href: "https://linkedin.com/in/hackwithshivam", label: "LinkedIn" },
-  { icon: XIcon, href: "https://x.com/SpeedGu05020583", label: "X (Twitter)" },
+  { icon: Github, href: "https://github.com/bhupeshanand5-jpg", label: "GitHub" },
+  { icon: Linkedin, href: "https://linkedin.com/in/bhupesh-anand-4a7386252", label: "LinkedIn" },
+  { icon: XIcon, href: "https://x.com/bhupeshanand5", label: "X (Twitter)" },
 ];
 
 const footerLinks = [
@@ -24,10 +24,10 @@ export const Footer = () => {
           {/* Logo & Copyright */}
           <div className="text-center md:text-left">
             <a href="#" className="text-xl font-bold tracking-tight">
-              S<span className="text-primary">.</span>
+              B<span className="text-primary">.</span>
             </a>
             <p className="text-sm text-muted-foreground mt-2">
-              © {currentYear} Shivam. All rights reserved.
+              © {currentYear} Bhupesh Kumar. All rights reserved.
             </p>
           </div>
 

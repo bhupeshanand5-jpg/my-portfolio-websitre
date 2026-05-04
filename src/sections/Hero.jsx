@@ -5,38 +5,36 @@ import {
   Github,
   Linkedin,
   Download,
+  Mail,
 } from "lucide-react";
 import { XIcon } from "../components/icons/XIcon";
 import { AnimatedBorderButton } from "../components/AnimatedBorderButton";
 
 const skills = [
-  "Modern JS",
-  "TypeScript",
+  "HTML5",
+  "CSS3",
+  "JavaScript (ES6+)",
+  "React.js",
   "Node.js",
-  "GraphQL",
-  "PostgreSQL",
-  "MongoDB",
-  "Redis",
-  "Docker",
-  "AWS",
-  "Vercel",
-  "Tailwind CSS",
-  "Prisma",
-  "Jest",
-  "Cypress",
-  "Figma",
+  "Advanced Java",
+  "Django",
+  "MySQL",
+  "SQL",
+  "UI/UX Design",
   "Git",
-  "GitHub Actions",
+  "GitHub",
+  "VS Code",
+  "Eclipse",
 ];
 
-export const Hero = () => {
+export const Hero = ({ onResumeClick }) => {
   return (
     <section className="relative min-h-screen flex items-center overflow-hidden">
       {/* Bg Layer 1: Base & Mesh */}
-      <div className="absolute inset-0 bg-[#0f1418]">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,#20b2a615_0%,transparent_50%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_0%_100%,#20b2a610_0%,transparent_50%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_100%_100%,#20b2a605_0%,transparent_50%)]" />
+      <div className="absolute inset-0 bg-[#0a0514]">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_0%,#8b5cf615_0%,transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_0%_100%,#8b5cf610_0%,transparent_50%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_100%_100%,#8b5cf605_0%,transparent_50%)]" />
       </div>
 
       {/* Bg Layer 2: Grid & Noise */}
@@ -56,7 +54,7 @@ export const Hero = () => {
             key={i}
             className="absolute w-1.5 h-1.5 rounded-full opacity-60"
             style={{
-              backgroundColor: "#20B2A6",
+              backgroundColor: "#8B5CF6",
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
               animation: `slow-drift ${15 + Math.random() * 20
@@ -75,7 +73,7 @@ export const Hero = () => {
             <div className="animate-fade-in">
               <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm text-primary">
                 <span className="w-2 h-2 bg-primary rounded-full animate-pulse" />
-                Aspiring Software Engineer | Frontend Developer
+                Aspiring Software Engineer | Full Stack Developer
               </span>
             </div>
 
@@ -91,7 +89,7 @@ export const Hero = () => {
                 </span>
               </h1>
               <p className="text-xl text-muted-foreground/80 max-w-xl leading-relaxed animate-fade-in animation-delay-200">
-                Hi, I'm Shivam — a Next-Gen developer architecting seamless digital experiences. 
+                Hi, I'm Bhupesh Kumar — a passionate Full Stack Developer architecting seamless digital experiences. 
                 I'm actively seeking my first professional role and would love to connect 
                 with recruiters, mentors, or fellow developers!
               </p>
@@ -104,7 +102,7 @@ export const Hero = () => {
                   Contact Me <ArrowRight className="w-5 h-5" />
                 </Button>
               </a>
-              <AnimatedBorderButton onClick={() => window.open('/projects/Shivam_Resume.pdf', '_blank')}>
+              <AnimatedBorderButton onClick={onResumeClick}>
                 <Download className="w-5 h-5" />
                 Download CV
               </AnimatedBorderButton>
@@ -114,9 +112,9 @@ export const Hero = () => {
             <div className="flex items-center gap-4 animate-fade-in animation-delay-400">
               <span className="text-sm text-muted-foreground">Follow me: </span>
               {[
-                { icon: Github, href: "https://github.com/ShivamChaturvedi54" },
-                { icon: Linkedin, href: "https://linkedin.com/in/hackwithshivam" },
-                { icon: XIcon, href: "https://x.com/SpeedGu05020583" },
+                { icon: Github, href: "https://github.com/bhupeshanand5-jpg" },
+                { icon: Linkedin, href: "https://linkedin.com/in/bhupesh-anand-4a7386252" },
+                { icon: Mail, href: "mailto:bhupeshanand5@gmail.com" },
               ].map((social, idx) => (
                 <a
                   key={idx}

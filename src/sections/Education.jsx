@@ -11,7 +11,7 @@ const educationData = [
   {
     period: "2020 — 2022",
     degree: "Higher Secondary Education",
-    institution: "Modern Academy, Lucknow",
+    institution: "HBSE, HARYANA",
     description:
       "Completed higher secondary education with a focus on Mathematics, Physics, and Computer Science.",
     technologies: ["Mathematics", "Physics", "Computer Science"],
@@ -59,7 +59,7 @@ export const Education = () => {
 
         {/* Timeline */}
         <div className="relative">
-          <div className="timeline-glow absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/70 via-primary/30 to-transparent md:-translate-x-1/2 shadow-[0_0_25px_rgba(32,178,166,0.8)]" />
+          <div className="timeline-glow absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/70 via-primary/30 to-transparent md:-translate-x-1/2 shadow-[0_0_25px_rgba(139,92,246,0.8)]" />
 
           {/* Education Items */}
           <div className="space-y-12">

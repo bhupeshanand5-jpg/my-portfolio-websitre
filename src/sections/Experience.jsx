@@ -1,38 +1,38 @@
 const experiences = [
   {
-    period: "June 2023 — Present",
-    role: "Full Stack Developer Intern",
-    company: "InnovateTech Solutions",
+    period: "2025",
+    role: "Advanced Java (Hibernate & SpringBoot)",
+    company: "Incapp Certification",
     description:
-      "Collaborating with the product team to build a real-time data visualization dashboard. Reduced API response time by 30% using Redis caching and optimized database queries.",
-    technologies: ["React", "Node.js", "Redis", "PostgreSQL"],
+      "Mastered enterprise Java development, focusing on backend architectures, database persistence with Hibernate, and building scalable APIs with Spring Boot.",
+    technologies: ["Java", "Hibernate", "Spring Boot", "MySQL"],
     current: true,
   },
   {
-    period: "Jan 2023 — May 2023",
-    role: "Frontend Developer (Project)",
-    company: "University Capstone Project",
+    period: "2025",
+    role: "Web Development Mastery",
+    company: "Incapp Certification",
     description:
-      "Engineered an AI-powered study assistant using React and OpenAI's GPT API. Implemented advanced state management and integrated seamless social authentication.",
-    technologies: ["React", "TypeScript", "Tailwind CSS", "OpenAI"],
+      "Completed a comprehensive web development program covering modern frontend and backend technologies, from vanilla JS to advanced frameworks.",
+    technologies: ["React", "Node.js", "JavaScript", "HTML/CSS"],
     current: false,
   },
   {
-    period: "Aug 2022 — Dec 2022",
-    role: "Open Source Contributor",
-    company: "GitHub Community",
+    period: "2023 — 2024",
+    role: "Full Stack Project: GreenGrocery",
+    company: "Personal Development",
     description:
-      "Contributed to major open-source UI libraries, fixing over 10+ critical bugs and improving documentation. Learned the importance of clean code and rigorous code reviews.",
-    technologies: ["JavaScript", "React", "Git", "Storybook"],
+      "Engineered a fully functional e-commerce platform. Implemented real-time cart state management and a responsive UI, focusing on end-to-end user experience.",
+    technologies: ["HTML5", "CSS3", "JavaScript", "Firebase"],
     current: false,
   },
   {
-    period: "Jun 2022 — Aug 2022",
-    role: "Freelance Designer & Developer",
-    company: "Local Business Partners",
+    period: "2022 — 2023",
+    role: "System Design: Nova UI",
+    company: "Open Source Project",
     description:
-      "Delivered high-performance, SEO-friendly landing pages for local startups. Leveraged motion design and optimized assets to achieve a 95+ PageSpeed score.",
-    technologies: ["HTML", "CSS", "Figma", "Vercel"],
+      "Designed and developed a comprehensive CSS component library. Focused on design tokens, custom properties, and creating a reusable UI ecosystem.",
+    technologies: ["CSS3", "Modern JS", "Design Systems"],
     current: false,
   },
 ];
@@ -77,7 +77,7 @@ export const Experience = () => {
 
         {/* Timeline */}
         <div className="relative">
-          <div className="timeline-glow absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/70 via-primary/30 to-transparent md:-translate-x-1/2 shadow-[0_0_25px_rgba(32,178,166,0.8)]" />
+          <div className="timeline-glow absolute left-0 md:left-1/2 top-0 bottom-0 w-[2px] bg-gradient-to-b from-primary/70 via-primary/30 to-transparent md:-translate-x-1/2 shadow-[0_0_25px_rgba(139,92,246,0.8)]" />
 
           {/* Experience Items */}
           <div className="space-y-12">

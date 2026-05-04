@@ -5,6 +5,8 @@ import {
   Send,
   CheckCircle,
   AlertCircle,
+  Linkedin,
+  Github,
 } from "lucide-react";
 import { Button } from "@/components/Button";
 import { useState } from "react";
@@ -14,19 +16,31 @@ const contactInfo = [
   {
     icon: Mail,
     label: "Email",
-    value: "vk451418@gmail.com",
-    href: "mailto:vk451418@gmail.com",
+    value: "bhupeshanand5@gmail.com",
+    href: "mailto:bhupeshanand5@gmail.com",
   },
   {
     icon: Phone,
     label: "Phone",
-    value: "+91 790593221",
-    href: "tel:+91790593221",
+    value: "+91 8287233642",
+    href: "tel:+918287233642",
+  },
+  {
+    icon: Linkedin,
+    label: "LinkedIn",
+    value: "bhupesh-anand-4a7386252",
+    href: "https://linkedin.com/in/bhupesh-anand-4a7386252",
+  },
+  {
+    icon: Github,
+    label: "GitHub",
+    value: "bhupeshanand5-jpg",
+    href: "https://github.com/bhupeshanand5-jpg",
   },
   {
     icon: MapPin,
     label: "Location",
-    value: "Noida, India",
+    value: "Greater Noida, India",
     href: "#",
   },
 ];
